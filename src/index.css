@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Switchable primary hue - default green */
+    --primary-h: 152;
+    --primary-s: 44%;
+    --primary-l: 34%;
+
+    --background: 40 30% 97%;
+    --foreground: 220 20% 14%;
+
+    --card: 40 25% 99%;
+    --card-foreground: 220 20% 14%;
+
+    --popover: 40 25% 99%;
+    --popover-foreground: 220 20% 14%;
+
+    --primary: var(--primary-h) var(--primary-s) var(--primary-l);
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 40 20% 93%;
+    --secondary-foreground: 220 20% 14%;
+
+    --muted: 40 15% 94%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 36 80% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 15% 88%;
+    --input: 40 15% 88%;
+    --ring: var(--primary-h) var(--primary-s) var(--primary-l);
+
+    --radius: 0.625rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Custom tokens */
+    --hero-gradient: linear-gradient(135deg, hsl(var(--primary) / 0.08), hsl(var(--accent) / 0.06));
+    --card-shadow: 0 1px 3px hsl(220 20% 14% / 0.04), 0 4px 12px hsl(220 20% 14% / 0.03);
+    --card-shadow-hover: 0 4px 16px hsl(220 20% 14% / 0.08), 0 8px 24px hsl(220 20% 14% / 0.04);
+    --nav-blur: saturate(180%) blur(12px);
+    --badge-discount: 0 72% 51%;
+  }
+
+  .dark {
+    --background: 222 30% 8%;
+    --foreground: 40 15% 92%;
+
+    --card: 222 25% 11%;
+    --card-foreground: 40 15% 92%;
+
+    --popover: 222 25% 11%;
+    --popover-foreground: 40 15% 92%;
+
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 222 20% 16%;
+    --secondary-foreground: 40 15% 92%;
+
+    --muted: 222 20% 16%;
+    --muted-foreground: 220 10% 60%;
+
+    --accent: 36 80% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 20% 18%;
+    --input: 222 20% 18%;
+    --ring: var(--primary-h) var(--primary-s) calc(var(--primary-l) + 15%);
+
+    --hero-gradient: linear-gradient(135deg, hsl(var(--primary) / 0.12), hsl(var(--accent) / 0.08));
+    --card-shadow: 0 1px 3px hsl(0 0% 0% / 0.2), 0 4px 12px hsl(0 0% 0% / 0.15);
+    --card-shadow-hover: 0 4px 16px hsl(0 0% 0% / 0.3), 0 8px 24px hsl(0 0% 0% / 0.2);
+    --badge-discount: 0 72% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    transition: color-scheme 0.3s;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .hero-gradient {
+    background: var(--hero-gradient);
+  }
+  .card-shadow {
+    box-shadow: var(--card-shadow);
+  }
+  .card-shadow-hover {
+    box-shadow: var(--card-shadow-hover);
+  }
+  .nav-blur {
+    backdrop-filter: var(--nav-blur);
+    -webkit-backdrop-filter: var(--nav-blur);
+  }
+}

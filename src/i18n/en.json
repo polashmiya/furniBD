@@ -1,0 +1,155 @@
+{
+  "brand": "FurniBD",
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "cart": "Cart",
+    "wishlist": "Wishlist",
+    "orders": "Orders",
+    "profile": "Profile",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "admin": "Admin"
+  },
+  "home": {
+    "hero_title": "Elevate Your Living Space",
+    "hero_subtitle": "Discover premium furniture crafted for Bangladeshi homes. Modern design meets timeless comfort.",
+    "shop_now": "Shop Now",
+    "explore": "Explore Collections",
+    "categories": "Browse Categories",
+    "featured": "Featured Products",
+    "recently_viewed": "Recently Viewed",
+    "why_us": "Why Choose FurniBD",
+    "quality": "Premium Quality",
+    "quality_desc": "Handcrafted with the finest materials",
+    "delivery": "Fast Delivery",
+    "delivery_desc": "Nationwide delivery across Bangladesh",
+    "support": "24/7 Support",
+    "support_desc": "We're always here to help you"
+  },
+  "shop": {
+    "title": "Shop",
+    "all": "All",
+    "search": "Search furniture...",
+    "sort": "Sort by",
+    "price_low": "Price: Low to High",
+    "price_high": "Price: High to Low",
+    "rating": "Rating",
+    "newest": "Newest",
+    "no_results": "No products found",
+    "filters": "Filters",
+    "clear": "Clear All"
+  },
+  "product": {
+    "add_to_cart": "Add to Cart",
+    "buy_now": "Buy Now",
+    "in_stock": "In Stock",
+    "out_of_stock": "Out of Stock",
+    "reviews": "Reviews",
+    "write_review": "Write a Review",
+    "related": "You May Also Like",
+    "description": "Description",
+    "qty": "Quantity",
+    "added": "Added to cart!",
+    "stock_limit": "Cannot exceed available stock"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "continue": "Continue Shopping",
+    "subtotal": "Subtotal",
+    "total": "Total",
+    "checkout": "Proceed to Checkout",
+    "remove": "Remove",
+    "items": "items"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "shipping": "Shipping Information",
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "address": "Address",
+    "city": "City",
+    "district": "District",
+    "payment": "Payment Method",
+    "cod": "Cash on Delivery",
+    "place_order": "Place Order",
+    "success": "Order placed successfully!"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Create Account",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full Name",
+    "confirm_password": "Confirm Password",
+    "no_account": "Don't have an account?",
+    "has_account": "Already have an account?",
+    "login_success": "Welcome back!",
+    "register_success": "Account created!",
+    "invalid_credentials": "Invalid email or password",
+    "email_exists": "Email already exists",
+    "password_mismatch": "Passwords don't match",
+    "required": "This field is required",
+    "invalid_email": "Invalid email format"
+  },
+  "orders": {
+    "title": "Order History",
+    "empty": "No orders yet",
+    "order_id": "Order",
+    "date": "Date",
+    "status": "Status",
+    "total": "Total",
+    "details": "View Details"
+  },
+  "categories": {
+    "sofa": "Sofa",
+    "bed": "Bed",
+    "dining-table": "Dining Table",
+    "chair": "Chair",
+    "wardrobe": "Wardrobe",
+    "office-furniture": "Office Furniture"
+  },
+  "footer": {
+    "about": "About FurniBD",
+    "about_text": "Premium furniture for modern Bangladeshi homes. Quality craftsmanship, contemporary design.",
+    "links": "Quick Links",
+    "support": "Customer Support",
+    "contact": "Contact Us",
+    "faq": "FAQ",
+    "shipping_info": "Shipping Info",
+    "returns": "Returns & Refunds",
+    "rights": "All rights reserved.",
+    "address": "Dhaka, Bangladesh"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "color": "Theme Color"
+  },
+  "wishlist": {
+    "title": "Wishlist",
+    "empty": "Your wishlist is empty",
+    "added": "Added to wishlist",
+    "removed": "Removed from wishlist"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "add_product": "Add Product",
+    "edit_product": "Edit Product",
+    "delete_product": "Delete Product",
+    "manage": "Manage Products",
+    "stock": "Stock"
+  },
+  "common": {
+    "bdt": "৳",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back"
+  }
+}
